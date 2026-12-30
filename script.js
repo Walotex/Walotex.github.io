@@ -57,7 +57,7 @@ Object.assign(T.en, {
 });
 
 const JOBS = [
-  { org:"Softcrédito", date:{es:"May 2025 – Sep 2025",en:"May 2025 – Sep 2025"},
+  { org:"Softcrédito", date:{es:"May 2025 – Jun 2026",en:"May 2025 – Jun 2026"},
     role:{es:"Científico de datos / Analista de datos",en:"Data Scientist / Data Analyst"},
     pts:{es:["PoC en Python para reestructurar esquemas de bases de datos: reducción del 70% en tiempos de carga mediante optimización de tipos de datos.","Normalización de bases de datos masivas y corrección de anomalías en registros de clientes, con mejoras en producción.","Diseño colaborativo de un data lake con arquitectura de medallas (Bronce, Plata, Oro).","Investigación de modelos predictivos para detección temprana de riesgo crediticio."],
          en:["Python PoCs to restructure database schemas: 70% reduction in table load times through data type optimization.","Normalized massive databases and fixed structural anomalies in customer records, shipping improvements to production.","Co-designed a scalable data lake using the medallion methodology (Bronze, Silver, Gold).","Researched predictive models for early credit risk and default detection."]},
@@ -82,7 +82,7 @@ const JOBS = [
     pts:{es:["Dashboard en Power BI que resume 5 años de información del área de egresos.","Limpieza de datos y procesos ETL para mejorar el análisis."],
          en:["Power BI dashboard summarizing five years of expenditure data.","Data cleaning and ETL processes to improve analysis."]},
     tags:["Power BI","Excel","SQL","Python"] },
-  { org:"Scale AI", date:{es:"Ene 2022 – Jun 2022",en:"Jan 2022 – Jun 2022"},
+  { org:"Scale AI", date:{es:"Ene 2022 – Jun 2023",en:"Jan 2022 – Jun 2023"},
     role:{es:"Control de calidad",en:"QA specialist"},
     pts:{es:["Garantía de calidad y precisión en el entrenamiento de inteligencia artificial."],
          en:["Ensured quality and accuracy in AI training data and quality control."]},

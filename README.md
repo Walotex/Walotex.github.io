@@ -1,3 +1,3 @@
 # Portafolio · Eduardo Mendoza Vargas
 
-Sitio estático (HTML/CSS/JS) bilingüe ES/EN. Publicado con GitHub Pages.
+Sitio estático bilingüe ES/EN de mi portafolio. Publicado con GitHub Pages.
